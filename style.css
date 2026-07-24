@@ -187,3 +187,19 @@ code { font-family: ui-monospace,SFMono-Regular,Consolas,monospace; }
   .project-cover { border-radius:18px; }
   .problem-grid { gap:14px; }
 }
+
+
+/* Language switch */
+.nav a.language-switch {
+  margin-left: 6px;
+  padding: 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  line-height: 1;
+}
+.nav a.language-switch::after { display: none; }
+.nav a.language-switch:hover { border-color: rgba(255,255,255,.32); }
+@media (max-width:680px) {
+  .nav a.language-switch { margin-left: 0; padding: 9px 14px; font-size: 22px; }
+}
