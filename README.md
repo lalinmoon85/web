@@ -19,7 +19,9 @@
 - `zh/breakdowns.html`：拆解与策划案作品专页。
 - `zh/breakdowns/`：五个拆解与策划案例详情页。
 - `zh/resume.html`：中文简历页面。
-- `zh/assets/pdf/luan-xinyun-resume-cn.pdf`：本次上传的中文简历。
+- `zh/assets/pdf/luan-xinyun-resume-cn.pdf`：中文站独立使用的中文简历，保持原文件不变。
+- `assets/pdf/english-resume-placeholder.pdf`：英文站当前使用的英文简历占位 PDF。
+- `assets/resume/english-resume-template.docx`：可编辑的英文简历 Word 模板。
 - `zh/assets/pdf/breakdowns/`：五份拆解与策划案原始 PDF。
 
 ## 后续编辑
@@ -29,6 +31,7 @@
 - 中文页面结构：编辑 `zh/*.html`、`zh/projects/*.html`、`zh/breakdowns/*.html`。
 - 整体样式：英文站编辑根目录 `style.css`；中文站编辑 `zh/style.css`。
 - 替换中文简历：用新 PDF 覆盖 `zh/assets/pdf/luan-xinyun-resume-cn.pdf`，文件名保持不变。
+- 完成英文简历后：编辑 `assets/resume/english-resume-template.docx`，导出为 PDF，并覆盖 `assets/pdf/english-resume-placeholder.pdf`。英文站的按钮与内嵌预览已指向该独立文件，无需再修改页面代码。
 
 ## 说明
 
@@ -37,3 +40,8 @@
 - 拆解与策划案卡片统一使用 PDF 第一页作为图片，并在 16:10 卡片区域内完整显示，因此不裁切且保持网格对齐。
 
 - 新增 `MMO 邮箱系统策划案`，原始文件位于 `zh/assets/pdf/breakdowns/mmo-mail-system.pdf`。
+
+
+## Resume separation
+
+The English and Chinese resume pages use separate PDF files. The English page currently shows a clearly labelled placeholder and offers an editable Word template. The Chinese page continues to use its existing Chinese PDF.

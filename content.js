@@ -2,7 +2,7 @@ window.PORTFOLIO = {
   site: {
     name: "Xinyun Luan",
     role: "Game Design / Interaction / Visual",
-    resume: "assets/pdf/luan-xinyun-resume.pdf",
+    resume: "assets/pdf/english-resume-placeholder.pdf",
     intro: "A game and interaction designer with a background in architecture, focused on spatial experience, gameplay systems, narrative pacing, and player feedback.",
     statement: "I translate architectural thinking—space, systems, behavior, and visual communication—into experiences that can be played, felt, and remembered."
   },
