@@ -20,8 +20,8 @@
 - `zh/breakdowns/`：五个拆解与策划案例详情页。
 - `zh/resume.html`：中文简历页面。
 - `zh/assets/pdf/luan-xinyun-resume-cn.pdf`：中文站独立使用的中文简历，保持原文件不变。
-- `assets/pdf/english-resume-placeholder.pdf`：英文站当前使用的英文简历占位 PDF。
-- `assets/resume/english-resume-template.docx`：可编辑的英文简历 Word 模板。
+- `assets/pdf/luan-xinyun-cv.pdf`：英文站使用的英文简历 PDF（本次已替换为你上传的 Curriculum Vitae）。
+- `assets/resume/english-resume-template.docx`：保留的英文简历 Word 编辑模板（当前网页不再链接该模板）。
 - `zh/assets/pdf/breakdowns/`：五份拆解与策划案原始 PDF。
 
 ## 后续编辑
@@ -31,7 +31,7 @@
 - 中文页面结构：编辑 `zh/*.html`、`zh/projects/*.html`、`zh/breakdowns/*.html`。
 - 整体样式：英文站编辑根目录 `style.css`；中文站编辑 `zh/style.css`。
 - 替换中文简历：用新 PDF 覆盖 `zh/assets/pdf/luan-xinyun-resume-cn.pdf`，文件名保持不变。
-- 完成英文简历后：编辑 `assets/resume/english-resume-template.docx`，导出为 PDF，并覆盖 `assets/pdf/english-resume-placeholder.pdf`。英文站的按钮与内嵌预览已指向该独立文件，无需再修改页面代码。
+- 更新英文简历时：用新 PDF 覆盖 `assets/pdf/luan-xinyun-cv.pdf`，保持文件名不变即可。
 
 ## 说明
 
@@ -44,4 +44,4 @@
 
 ## Resume separation
 
-The English and Chinese resume pages use separate PDF files. The English page currently shows a clearly labelled placeholder and offers an editable Word template. The Chinese page continues to use its existing Chinese PDF.
+The English and Chinese resume pages use separate PDF files. The English page now uses the uploaded English Curriculum Vitae at `assets/pdf/luan-xinyun-cv.pdf`. The Chinese page continues to use its separate Chinese PDF.
