@@ -5,10 +5,12 @@
   if (!project) return;
 
   const next = data.projects[(data.projects.indexOf(project)+1)%data.projects.length];
-  document.title = `${project.title}｜栾昕芸`;
+  document.title = `${project.title} | Xinyun Luan`;
   document.querySelector('meta[name="description"]').content = project.summary;
 
-  const set = (sel, value) => document.querySelectorAll(sel).forEach(el => el.textContent = value);
+  const set = (sel, value) => {
+    document.querySelectorAll(sel).forEach(el => el.textContent = value);
+  };
   set("[data-category]", project.category);
   set("[data-year-text]", project.year);
   set("[data-role]", project.role);
@@ -22,7 +24,7 @@
   const cover = document.querySelector("[data-cover]");
   if (cover) {
     cover.src = `../${project.cover}`;
-    cover.alt = `${project.title}项目主视觉`;
+    cover.alt = `${project.title} project key visual`;
     cover.width = project.coverWidth;
     cover.height = project.coverHeight;
   }
@@ -32,8 +34,12 @@
 
   const video = document.querySelector("[data-video]");
   if (video) {
-    if (project.video) { video.href = project.video; video.hidden = false; }
-    else video.hidden = true;
+    if (project.video) {
+      video.href = project.video;
+      video.hidden = false;
+    } else {
+      video.hidden = true;
+    }
   }
 
   const story = document.querySelector("[data-story]");

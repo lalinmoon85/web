@@ -21,34 +21,21 @@
     });
   }
 
-  const renderCards = (grid, items, type) => {
-    if (!grid) return;
+  const grid = qs("[data-project-grid]");
+  if (grid) {
     const depth = grid.dataset.depth === "1" ? "../" : "";
-    const isBreakdown = type === "breakdown";
-    grid.classList.toggle("breakdown-grid", isBreakdown);
-    grid.classList.toggle("project-grid", !isBreakdown || grid.classList.contains("project-grid"));
-    grid.innerHTML = items.map((p,i) => `
-      <article class="project-card ${isBreakdown ? 'breakdown-card' : ''} reveal" style="--delay:${i*70}ms">
-        <a href="${depth}${p.pageUrl}" aria-label="查看${p.title}">
-          ${isBreakdown ? `
-          <div class="project-meta breakdown-meta">
-            <p class="meta-top">${p.year} · ${p.category}</p>
-            <div class="project-title-row"><h3>${p.title}</h3><span aria-hidden="true">↗</span></div>
-            <p>${p.summary}</p>
-          </div>
-          <div class="project-media breakdown-media"><img src="${depth}${p.cover}" alt="${p.title}主视觉" width="${p.coverWidth}" height="${p.coverHeight}" ${i<2?'':'loading="lazy"'}></div>` : `
-          <div class="project-media"><img src="${depth}${p.cover}" alt="${p.title}主视觉" width="${p.coverWidth}" height="${p.coverHeight}" ${i<2?'':'loading="lazy"'}></div>
+    grid.innerHTML = data.projects.map((p,i) => `
+      <article class="project-card reveal" style="--delay:${i*70}ms">
+        <a href="${depth}${p.pageUrl}" aria-label="View ${p.title} project">
+          <div class="project-media"><img src="${depth}${p.cover}" alt="${p.title} project key visual" width="${p.coverWidth}" height="${p.coverHeight}" ${i<2?'':'loading="lazy"'}></div>
           <div class="project-meta">
             <p class="meta-top">${p.year} · ${p.category}</p>
             <div class="project-title-row"><h3>${p.title}</h3><span aria-hidden="true">↗</span></div>
             <p>${p.summary}</p>
-          </div>`}
+          </div>
         </a>
       </article>`).join("");
-  };
-
-  renderCards(qs("[data-project-grid]"), data.projects, "project");
-  renderCards(qs("[data-breakdown-grid]"), data.breakdowns, "breakdown");
+  }
 
   const reveals = qsa(".reveal");
   if ("IntersectionObserver" in window) {

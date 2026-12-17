@@ -1,0 +1,22 @@
+English-side repair patch for lalinmoon85/web
+
+Upload/overwrite these paths at the ROOT of the GitHub repository:
+- index.html
+- about.html
+- resume.html
+- content.js
+- script.js
+- project.js
+- projects/whispering-motion.html
+- projects/timeless-puzzle.html
+- projects/cities.html
+- projects/echoes-of-ruins.html
+- assets/pdf/english-resume-placeholder.pdf
+
+IMPORTANT:
+1. Extract this ZIP first. Upload the files while preserving the folder paths above.
+2. The files must go directly into the repository root, not inside a new wrapper folder.
+3. Do NOT upload anything into /zh and do NOT replace zh/content.js, zh/about.html, zh/resume.html, or the Chinese CV.
+4. Root content.js is the English data source. It controls the English project-card categories, summaries, and English project detail content.
+5. The English navigation links point to root index.html, about.html, and resume.html. The language switch alone points into /zh/.
+6. The English resume page uses assets/pdf/english-resume-placeholder.pdf as its stable path; the PDF at that path is replaced with the uploaded English CV.
